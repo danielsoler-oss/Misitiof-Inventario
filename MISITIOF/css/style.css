@@ -1,0 +1,438 @@
+/* =========================================================
+   EDICIONES FARES - DISEÑO WEB
+   Escala de Grises y Blanco con Acentos Suaves
+========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f4f5f7;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+}
+
+
+/* =========================================================
+   CONTENEDOR PRINCIPAL
+========================================================= */
+
+.contenedor-principal {
+    width: 1250px;
+    min-width: 1050px;
+    min-height: 620px;
+    margin: 30px auto;
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .05);
+}
+
+
+/* =========================================================
+   ENCABEZADO
+========================================================= */
+
+.encabezado {
+    background: #4a4a4a;
+    color: #ffffff;
+    padding: 20px 22px;
+    border-radius: 10px 10px 0 0;
+}
+
+.encabezado h1 {
+    margin: 0;
+    font-size: 31px;
+    font-weight: normal;
+}
+
+
+/* =========================================================
+   MENÚ
+========================================================= */
+
+.menu {
+    background: #f8f9fa;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 10px 22px;
+}
+
+.menu a {
+    display: inline-block;
+    color: #555555;
+    text-decoration: none;
+    margin-right: 15px;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.menu a:hover {
+    background: #6c757d;
+    color: white;
+    text-decoration: none;
+}
+
+
+/* =========================================================
+   CONTENIDO
+========================================================= */
+
+.contenido {
+    padding: 18px;
+}
+
+
+/* =========================================================
+   MENSAJES
+========================================================= */
+
+.mensaje {
+    width: 100%;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+
+/* =========================================================
+   FORMULARIO + TABLA
+   SIEMPRE UNO AL LADO DEL OTRO
+========================================================= */
+
+.clientes-contenedor {
+    display: grid !important;
+    grid-template-columns: 380px minmax(650px, 1fr);
+    gap: 25px;
+    width: 100%;
+    align-items: start;
+}
+
+
+/* =========================================================
+   FORMULARIO
+========================================================= */
+
+.formulario-cliente {
+    width: 380px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, .05);
+    overflow: hidden;
+}
+
+/* MODIFICADO: Mismo color que .titulo-clientes */
+.titulo-formulario {
+    background: #6c757d;
+    color: #ffffff;
+    padding: 12px 15px;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.formulario-contenido {
+    padding: 15px;
+}
+
+label {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 3px;
+    color: #495057;
+}
+
+.form-control {
+    border-radius: 6px;
+    border: 1px solid #ced4da;
+    font-size: 14px;
+    padding: 6px 8px;
+    background: #fff;
+    color: #333333;
+}
+
+.form-control:focus {
+    border-color: #6c757d;
+    box-shadow: 0 0 5px rgba(108, 117, 125, .4);
+}
+
+textarea.form-control {
+    resize: vertical;
+    min-height: 75px;
+}
+
+
+/* =========================================================
+   BOTÓN GUARDAR
+========================================================= */
+
+.btn-fares {
+    background: #6c757d;
+    color: #ffffff;
+    border-radius: 6px;
+    padding: 7px 24px;
+    border: none;
+    transition: .3s;
+    cursor: pointer;
+}
+
+.btn-fares:hover {
+    background: #495057;
+    color: #fff;
+}
+
+
+/* =========================================================
+   CLIENTES REGISTRADOS
+========================================================= */
+
+.clientes-registrados {
+    width: 100% !important;
+    min-width: 0;
+    margin: 0 !important;
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, .05);
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   TÍTULO CLIENTES
+========================================================= */
+
+.titulo-clientes {
+    margin: 0;
+    background: #6c757d;
+    color: white;
+    text-align: center;
+    font-size: 19px;
+    font-weight: bold;
+    padding: 12px;
+}
+
+
+/* =========================================================
+   TABLA
+========================================================= */
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabla-clientes {
+    width: 100%;
+    min-width: 650px;
+    margin: 0;
+    background: #fff;
+    border-collapse: collapse;
+}
+
+.tabla-clientes thead {
+    background: #e9ecef;
+}
+
+.tabla-clientes th {
+    color: #212529;
+    text-align: center;
+    vertical-align: middle;
+    padding: 10px 7px;
+    font-size: 13px;
+    border: none;
+    white-space: nowrap;
+}
+
+.tabla-clientes td {
+    text-align: center;
+    vertical-align: middle;
+    padding: 9px 7px;
+    color: #495057;
+    border-color: #f1f3f5;
+    font-size: 13px;
+}
+
+.tabla-clientes tbody tr:nth-child(even) {
+    background: #f8f9fa;
+}
+
+.tabla-clientes tbody tr:hover {
+    background: #e2e6ea;
+}
+
+
+/* =========================================================
+   ACCIONES
+========================================================= */
+
+.tabla-clientes td.acciones {
+    white-space: nowrap !important;
+    width: 190px;
+    min-width: 190px;
+    text-align: center;
+}
+
+.tabla-clientes td.acciones a {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    width: auto;
+    padding: 6px 9px;
+    margin: 2px;
+    font-size: 11px;
+    font-weight: 600;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    vertical-align: middle;
+    white-space: nowrap;
+    transition: 0.2s;
+}
+
+
+/* =========================================================
+   BOTÓN MODIFICAR (Verde suave)
+========================================================= */
+
+.tabla-clientes a.btn-warning {
+    background: #d1e7dd;
+    color: #0f5132;
+}
+
+.tabla-clientes a.btn-warning:hover {
+    background: #a3cfbb;
+    color: #0a3622;
+}
+
+
+/* =========================================================
+   BOTÓN ELIMINAR (Rojo suave)
+========================================================= */
+
+.tabla-clientes a.btn-danger {
+    background: #f8d7da;
+    color: #842029;
+}
+
+.tabla-clientes a.btn-danger:hover {
+    background: #f1aeb5;
+    color: #58151c;
+}
+
+
+/* =========================================================
+   PAGINACIÓN
+========================================================= */
+
+.paginacion {
+    padding: 15px 10px 18px;
+    background: #ffffff;
+    text-align: center;
+}
+
+.paginacion .pagination {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.paginacion .page-link {
+    color: #495057;
+    border-color: #dee2e6;
+    background: #ffffff;
+}
+
+.paginacion .page-link:hover {
+    background: #e9ecef;
+    color: #212529;
+}
+
+.paginacion .page-item.active .page-link {
+    background: #6c757d;
+    border-color: #6c757d;
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   VISTA MODIFICAR CLIENTE
+========================================================= */
+
+.contenedor-principal .encabezado-modificar,
+.formulario-modificar .titulo-formulario,
+h2.titulo-modificar,
+.card-header,
+.card-primary > .card-header,
+.bg-primary {
+    background: #4a4a4a !important;
+    background-color: #4a4a4a !important;
+    color: #ffffff !important;
+}
+
+
+/* =========================================================
+   BOTÓN ACTUALIZAR
+========================================================= */
+
+.btn-actualizar,
+.btn-success {
+    background: #495057 !important;
+    border-color: #495057 !important;
+    color: #ffffff !important;
+    border-radius: 6px;
+    padding: 7px 20px;
+}
+
+.btn-actualizar:hover,
+.btn-success:hover {
+    background: #343a40 !important;
+    border-color: #343a40 !important;
+    color: #ffffff !important;
+}
+
+
+/* =========================================================
+   BOTÓN CANCELAR
+========================================================= */
+
+.btn-cancelar,
+.btn-secondary {
+    background: #e9ecef !important;
+    border-color: #e9ecef !important;
+    color: #495057 !important;
+    border-radius: 6px;
+    padding: 7px 20px;
+}
+
+.btn-cancelar:hover,
+.btn-secondary:hover {
+    background: #ced4da !important;
+    border-color: #ced4da !important;
+    color: #212529 !important;
+}
+
+
+/* =========================================================
+   PIE
+========================================================= */
+
+.pie {
+    text-align: center;
+    padding: 15px;
+    color: #868e96;
+    font-size: 13px;
+}
+
